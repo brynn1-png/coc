@@ -1,0 +1,135 @@
+:root{
+    --text-color: #eefcee;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+body{
+    font-family: 'poppins', sans-serif;
+
+   background-image: linear-gradient(to right,#052500 ,#59a35c);
+    
+}
+a,
+h1,
+h4,
+h3,
+label,
+span{
+    color : var(--text-color);
+    text-decoration: none;
+}
+nav .navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 200px;
+}
+nav .navbar .left h1{
+    font-size: 28px;
+    font-weight: 600;
+}
+nav .navbar .right a{
+    margin: 0 25px;
+    font-weight: 500;
+}
+
+
+
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+section .sidebar{
+    flex: 2;
+    text-align: center;
+    position: sticky;
+   
+}
+section .sidebar i{
+    color: var(--text-color);
+    margin: 15px 0;
+    font-size: 24px;
+
+}
+section .info{
+   flex: 3;
+   
+}
+section .info h4{
+    font-weight: 300;
+    font-size: 14px;
+    margin-bottom: 50px;
+}
+section .info label{
+    font-size: 18px;
+    font-weight: 500; 
+    margin-bottom: 50px;
+}
+section .info h1{
+    font-size: 100px;
+    font-family: 'fantasy';
+    margin-bottom: 30px;
+}
+
+    
+
+section .info h3{
+    font-size: 16px;
+    font-weight: 300;
+    padding-bottom: 50px;
+}
+section .info .buttons{
+    display: flex;
+    gap: 20px;
+}
+section .info .buttons :hover{
+    opacity: 0.8;
+    transition: 2ms;
+
+}
+
+section .info .buttons .compare{
+    padding: 5px 20px;
+    background-color:#3e7440 ;
+    border: 2px solid #3e7440;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+}
+section .info .buttons .watch{
+    padding: 5px 20px;
+    border: 2px solid var(--text-color);
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+
+section .img{
+    flex: 5;
+    text-align: center;
+    padding: 0 100px;
+    margin-top: 50px;
+    margin-right: 150px;
+    
+}
+
+section .img img{
+    width:400px;
+    transition: 0.3s ease-in-out;
+}
+section .img img:hover{
+    width:420px;
+    cursor: pointer;
+ 
+
+}
